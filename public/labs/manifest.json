@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-27T17:01:58.320Z",
+  "projectCount": 23,
+  "totalBytes": 5456300,
+  "labs": [
+    {
+      "slug": "length-time-lab",
+      "title": "长度与时间",
+      "fileCount": 4,
+      "totalBytes": 220324,
+      "htmlRewritten": true,
+      "indexSha256": "adee75669baf521f5c19f3b031472ad57f86f6ec395b046d81c4750cdcb10b7a"
+    },
+    {
+      "slug": "motion-lab",
+      "title": "运动与静止",
+      "fileCount": 4,
+      "totalBytes": 228928,
+      "htmlRewritten": true,
+      "indexSha256": "94a62d31d71281b36c594a661eda9cef76ea71618acec861389226482feccfe3"
+    },
+    {
+      "slug": "sound-lab",
+      "title": "声现象",
+      "fileCount": 4,
+      "totalBytes": 276003,
+      "htmlRewritten": true,
+      "indexSha256": "a5b4ef58b901096e244528205ee55ffc62fa15c6db4dfaf3567ec71fc54cbe4d"
+    },
+    {
+      "slug": "phase-change-lab",
+      "title": "物态变化",
+      "fileCount": 4,
+      "totalBytes": 316312,
+      "htmlRewritten": true,
+      "indexSha256": "cfb172905785266c4a81402ab0a29c9592579234ab5a6ea41ebe085d63f48392"
+    },
+    {
+      "slug": "light-lab",
+      "title": "光现象",
+      "fileCount": 4,
+      "totalBytes": 264197,
+      "htmlRewritten": true,
+      "indexSha256": "2d94521d61610ebdd405a7d675726c39956e31a39d75eb22bad228d3979f6d25"
+    },
+    {
+      "slug": "lens-lab",
+      "title": "透镜及其应用",
+      "fileCount": 4,
+      "totalBytes": 262014,
+      "htmlRewritten": true,
+      "indexSha256": "e4677750d7a2722a90d50c4c88491a6e61b6886ca843ba827e0379ce2669d72c"
+    },
+    {
+      "slug": "mass-density-lab",
+      "title": "质量与密度",
+      "fileCount": 4,
+      "totalBytes": 247884,
+      "htmlRewritten": true,
+      "indexSha256": "a82fe90f0c5e8964814149c272420e8bb19b646e7f2e836154bd7dbe2dab9cd7"
+    },
+    {
+      "slug": "force-lab",
+      "title": "力",
+      "fileCount": 4,
+      "totalBytes": 226491,
+      "htmlRewritten": true,
+      "indexSha256": "0310459d912a4e611cf743ecbfb19f5558917345efb9aedfe8124bab0e773874"
+    },
+    {
+      "slug": "motion-force-lab",
+      "title": "运动和力",
+      "fileCount": 4,
+      "totalBytes": 227400,
+      "htmlRewritten": true,
+      "indexSha256": "27bce4d3ddf1e33c0fa0a5e3e62de0cfa31e75ebd8dfaf27a89391547d070bf4"
+    },
+    {
+      "slug": "pressure-lab",
+      "title": "压强",
+      "fileCount": 4,
+      "totalBytes": 231088,
+      "htmlRewritten": true,
+      "indexSha256": "630e1236055b8f8a9d98ecdf679ddd24ab4178ae0387d13bb65f5a41ef4730a3"
+    },
+    {
+      "slug": "buoyancy-lab",
+      "title": "浮力",
+      "fileCount": 4,
+      "totalBytes": 223525,
+      "htmlRewritten": true,
+      "indexSha256": "20385a5f63cc803ac10a191375d758ea12f22c687f17d0d6f5d56ccf28af26ea"
+    },
+    {
+      "slug": "work-energy-lab",
+      "title": "功和机械能",
+      "fileCount": 4,
+      "totalBytes": 232740,
+      "htmlRewritten": true,
+      "indexSha256": "3d501a9714bdbbfae477a38c120aa7c2d6f0497d81651ac90ce6bb3293a1152f"
+    },
+    {
+      "slug": "simple-machines-lab",
+      "title": "简单机械",
+      "fileCount": 4,
+      "totalBytes": 234933,
+      "htmlRewritten": true,
+      "indexSha256": "f35f0c0d4e49808a3dd110c5d10214a020294866551f6f6e3863c2288d9044e9"
+    },
+    {
+      "slug": "internal-energy-lab",
+      "title": "内能",
+      "fileCount": 4,
+      "totalBytes": 222363,
+      "htmlRewritten": true,
+      "indexSha256": "3c59921101d3b83b56c8efe9015df4acfe353f19b7702fb92853110059cb8f74"
+    },
+    {
+      "slug": "energy-utilization-lab",
+      "title": "内能的利用",
+      "fileCount": 4,
+      "totalBytes": 218976,
+      "htmlRewritten": true,
+      "indexSha256": "0f1c41ecb370a785822bc52935113155d8c2b5c9bdf0509aa34518c50b6f1302"
+    },
+    {
+      "slug": "current-circuit-lab",
+      "title": "电流和电路",
+      "fileCount": 4,
+      "totalBytes": 222081,
+      "htmlRewritten": true,
+      "indexSha256": "19bb79eededc29a3ec5af98b0bdbe1f0c5292d792e7e15e1453673b3187794bc"
+    },
+    {
+      "slug": "voltage-resistance-lab",
+      "title": "电压 电阻",
+      "fileCount": 4,
+      "totalBytes": 222081,
+      "htmlRewritten": true,
+      "indexSha256": "ee15beab8070122cecf295d2431e9c7719a4bb5c3ccc24252773623cc0d9e147"
+    },
+    {
+      "slug": "ohm-law-lab",
+      "title": "欧姆定律",
+      "fileCount": 4,
+      "totalBytes": 217616,
+      "htmlRewritten": true,
+      "indexSha256": "5f436fd0414046b955aceeb76750ae2aca7fe70dca2f942bfa8ab1ef45cd2433"
+    },
+    {
+      "slug": "electric-power-lab",
+      "title": "电功率",
+      "fileCount": 4,
+      "totalBytes": 215114,
+      "htmlRewritten": true,
+      "indexSha256": "7fd0e00f42d6f9e92dcad6c96f544ba5745e2fb0973fed2c7bae6bf57a89e97e"
+    },
+    {
+      "slug": "household-electricity-lab",
+      "title": "生活用电",
+      "fileCount": 4,
+      "totalBytes": 237010,
+      "htmlRewritten": true,
+      "indexSha256": "1164dfaad34a8590b7bd395afdaa266fc624be7052464fa32849c2d465b43bd0"
+    },
+    {
+      "slug": "magnetism-lab",
+      "title": "电与磁",
+      "fileCount": 4,
+      "totalBytes": 242293,
+      "htmlRewritten": true,
+      "indexSha256": "a15368535ca69b65bbbc6f5fe0eba72c8f49c1a46c60de2f49feb37f69cb0d7c"
+    },
+    {
+      "slug": "electromagnetic-wave-lab",
+      "title": "电磁波及其应用",
+      "fileCount": 4,
+      "totalBytes": 235118,
+      "htmlRewritten": true,
+      "indexSha256": "9af224d0b812e581ba1ebfbf60259b7f2087387fe99bc9978bdd1f6feeb88f93"
+    },
+    {
+      "slug": "energy-sustainability-lab",
+      "title": "能源与可持续发展",
+      "fileCount": 4,
+      "totalBytes": 231809,
+      "htmlRewritten": true,
+      "indexSha256": "44ec010ce51f3350ae4d40bc7a8ae6de411aed9c47b9b1d4f457e9ca6221cc14"
+    }
+  ]
+}
